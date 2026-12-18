@@ -9,12 +9,12 @@
 
 <!-- ============ TYPING SUBTITLE SVG ============ -->
 <picture>
-  <source media="(prefers-color-scheme: dark)" srcset="https://readme-typing-svg.demolab.com/?font=Fira+Code&weight=600&size=18&pause=1800&color=38BDF8&center=true&vCenter=true&width=450&height=38&lines=Web+Developer+%26+Software+Engineering;Aspiring+Data+Analyst;Building+Clean+%26+Responsive+Apps">
-  <source media="(prefers-color-scheme: light)" srcset="https://readme-typing-svg.demolab.com/?font=Fira+Code&weight=600&size=18&pause=1800&color=0369A1&center=true&vCenter=true&width=450&height=38&lines=Web+Developer+%26+Software+Engineering;Aspiring+Data+Analyst;Building+Clean+%26+Responsive+Apps">
-  <img alt="Web Developer | Aspiring Data Analyst" src="https://readme-typing-svg.demolab.com/?font=Fira+Code&weight=600&size=18&pause=1800&color=0369A1&center=true&vCenter=true&width=450&height=38&lines=Web+Developer+%26+Software+Engineering;Aspiring+Data+Analyst;Building+Clean+%26+Responsive+Apps">
+  <source media="(prefers-color-scheme: dark)" srcset="https://readme-typing-svg.demolab.com/?font=Fira+Code&weight=600&size=18&pause=1800&color=38BDF8&center=true&vCenter=true&width=450&height=38&lines=Information+Systems+Student;Web+Development+%26+Software+Engineering;Aspiring+Data+Analyst">
+  <source media="(prefers-color-scheme: light)" srcset="https://readme-typing-svg.demolab.com/?font=Fira+Code&weight=600&size=18&pause=1800&color=0369A1&center=true&vCenter=true&width=450&height=38&lines=Information+Systems+Student;Web+Development+%26+Software+Engineering;Aspiring+Data+Analyst">
+  <img alt="Information Systems Student | Web Development & Software Engineering | Aspiring Data Analyst" src="https://readme-typing-svg.demolab.com/?font=Fira+Code&weight=600&size=18&pause=1800&color=0369A1&center=true&vCenter=true&width=450&height=38&lines=Information+Systems+Student;Web+Development+%26+Software+Engineering;Aspiring+Data+Analyst">
 </picture>
 
-<!-- ============ PRIMARY ACTIONS & STATS ============ -->
+<!-- ============ PRIMARY LINKS & METRICS ============ -->
 <p align="center">
   <a href="https://ggyaaaan.vercel.app"><img src="https://img.shields.io/badge/Portfolio-0369a1?style=for-the-badge&logo=vercel&logoColor=white" alt="Portfolio"></a>
   <a href="https://www.linkedin.com/in/mark-gian-abejero-a69777298"><img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn"></a>
@@ -26,12 +26,12 @@
   <img src="https://komarev.com/ghpvc/?username=Markgian06&color=0369a1&style=flat-square&label=VIEWS" alt="Profile Views">
 </p>
 
-<!-- ============ QUICK NAVIGATION ============ -->
+<!-- ============ NAVIGATION ============ -->
 <p align="center">
-  <a href="#about">About</a> &nbsp;•&nbsp;
-  <a href="#tech-stack">Tech Stack</a> &nbsp;•&nbsp;
-  <a href="#projects">Projects</a> &nbsp;•&nbsp;
-  <a href="#activity">Activity</a> &nbsp;•&nbsp;
+  <a href="#about">About</a> &nbsp;|&nbsp;
+  <a href="#technical-skills">Technical Skills</a> &nbsp;|&nbsp;
+  <a href="#selected-projects">Selected Projects</a> &nbsp;|&nbsp;
+  <a href="#github-activity">GitHub Activity</a> &nbsp;|&nbsp;
   <a href="#contact">Contact</a>
 </p>
 
@@ -39,30 +39,30 @@
 
 ---
 
-## About Me
+## About
 
-I am a **Bachelor of Science in Information Systems** student focused on building clean, functional, and responsive web applications while transitioning toward **Data Analytics**.
+I am a **Bachelor of Science in Information Systems** student specializing in web development and software engineering, with a focus on building structured, responsive applications and advancing into **Data Analytics**.
 
-| Focus | Currently Learning | Career Goal |
+| Primary Focus | Current Coursework & Study | Career Objective |
 | :--- | :--- | :--- |
-| Web Development & Software Engineering | OOP in **C++ & Java**, full-stack databases, **SQL, Python, Excel, Power BI, Tableau** | Become a **Data Analyst** who turns raw data into clear decisions |
+| Web Development and Software Engineering | Object-Oriented Programming (**C++, Java**), database-driven full-stack applications, **SQL, Python, Excel, Power BI, Tableau** | Become a **Data Analyst** translating raw data into structured, decision-ready insights |
 
 <details>
-<summary><b>View my learning roadmap</b></summary>
+<summary><b>Development Roadmap</b></summary>
 <br>
 
 | Status | Milestone |
 | :--- | :--- |
-| ✅ **Completed** | Built and deployed personal portfolio website |
-| 🔄 **In Progress** | Strengthening OOP fundamentals in C++ and Java |
-| ⏭️ **Up Next** | Full-stack applications backed by a real database |
-| 🎯 **Goal** | Land a Data Analyst role / internship |
+| **Completed** | Developed and deployed personal portfolio website |
+| **In Progress** | Strengthening object-oriented programming in C++ and Java |
+| **Next** | Building full-stack applications integrated with relational databases |
+| **Objective** | Secure a Data Analyst internship or entry-level role |
 
 </details>
 
 ---
 
-## Tech Stack
+## Technical Skills
 
 <div align="center">
 
@@ -71,12 +71,12 @@ I am a **Bachelor of Science in Information Systems** student focused on buildin
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="https://skillicons.dev/icons?i=html,css,js,react,tailwind,vite,java,cpp,py,mysql,firebase,git,vscode,vercel&theme=dark&perline=7">
   <source media="(prefers-color-scheme: light)" srcset="https://skillicons.dev/icons?i=html,css,js,react,tailwind,vite,java,cpp,py,mysql,firebase,git,vscode,vercel&theme=light&perline=7">
-  <img alt="Core Tech Stack" src="https://skillicons.dev/icons?i=html,css,js,react,tailwind,vite,java,cpp,py,mysql,firebase,git,vscode,vercel&theme=light&perline=7">
+  <img alt="Core Technical Skills" src="https://skillicons.dev/icons?i=html,css,js,react,tailwind,vite,java,cpp,py,mysql,firebase,git,vscode,vercel&theme=light&perline=7">
 </picture>
 
 <br><br>
 
-**Data Analytics Path (Learning)**
+**Data Analytics Track (In Progress)**
 
 <p align="center">
   <img src="https://img.shields.io/badge/Python-1e293b?style=flat-square&logo=python&logoColor=38bdf8" alt="Python">
@@ -90,29 +90,29 @@ I am a **Bachelor of Science in Information Systems** student focused on buildin
 
 ---
 
-## Featured Projects
+## Selected Projects
 
 <table width="100%">
   <tr>
     <td width="50%" valign="top">
       <h3>Personal Portfolio</h3>
-      <p>Developer portfolio showcasing my projects, skills, and background with a clean responsive layout.</p>
+      <p>A responsive developer portfolio presenting completed projects, technical skills, and academic background.</p>
       <p>
         <code>React</code> <code>Vite</code> <code>Tailwind CSS</code>
       </p>
       <p>
-        <a href="https://ggyaaaan.vercel.app"><b>Live Site ↗</b></a> &nbsp;•&nbsp;
+        <a href="https://ggyaaaan.vercel.app"><b>Live Site</b></a> &nbsp;|&nbsp;
         <a href="https://github.com/Markgian06/PORTFOLIO">Source Code</a>
       </p>
     </td>
     <td width="50%" valign="top">
       <h3>Timeless Brew</h3>
-      <p>A clean, simple front-end coffee shop web page designed for straightforward browsing and visual clarity.</p>
+      <p>A front-end coffee shop web application designed for straightforward navigation and visual clarity.</p>
       <p>
         <code>HTML</code> <code>CSS</code> <code>JavaScript</code>
       </p>
       <p>
-        <sub>Status: Completed • Front-end Project</sub>
+        <sub>Status: Completed | Front-End Project</sub>
       </p>
     </td>
   </tr>
@@ -124,7 +124,7 @@ I am a **Bachelor of Science in Information Systems** student focused on buildin
 
 <div align="center">
 
-<!-- Stats + Top Languages side by side -->
+<!-- Stats and Top Languages side by side -->
 <p align="center">
   <a href="https://github.com/Markgian06?tab=repositories">
     <picture>
@@ -140,7 +140,7 @@ I am a **Bachelor of Science in Information Systems** student focused on buildin
   </picture>
 </p>
 
-<!-- Streak -->
+<!-- Contribution Streak -->
 <p align="center">
   <picture>
     <source media="(prefers-color-scheme: dark)" srcset="https://streak-stats.demolab.com/?user=Markgian06&background=0f172a&stroke=38bdf8&ring=38bdf8&fire=38bdf8&currStreakLabel=38bdf8&sideLabels=e2e8f0&currStreakNum=e2e8f0&sideNums=e2e8f0&dates=94a3b8&hide_border=true">
@@ -152,7 +152,7 @@ I am a **Bachelor of Science in Information Systems** student focused on buildin
 </div>
 
 <details>
-<summary><b>View detailed contribution graph &amp; yearly history</b></summary>
+<summary><b>Contribution Graph and Yearly History</b></summary>
 <br>
 
 <picture>
@@ -175,7 +175,7 @@ I am a **Bachelor of Science in Information Systems** student focused on buildin
 
 ## Contact
 
-Open to **collaboration**, **internships**, and **professional networking**.
+Available for **internships**, **project collaboration**, and **professional networking**.
 
 <div align="center">
 
@@ -187,7 +187,7 @@ Open to **collaboration**, **internships**, and **professional networking**.
 
 <br>
 
-<sub><a href="#top">↑ Back to top</a></sub>
+<sub><a href="#top">Back to top</a></sub>
 
 <!-- ============ FOOTER SVG (Capsule Render) ============ -->
 <picture>
