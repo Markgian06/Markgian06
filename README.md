@@ -80,7 +80,7 @@ A responsive developer portfolio presenting completed projects, technical skills
 
 `React` `Vite` `Tailwind CSS`
 
-**[View Live Site](https://ggyaaaan.vercel.app)** • [Source Code](https://github.com/Markgian06/PORTFOLIO)
+**[View Live Site](https://ggyaaaan.vercel.app)**
 
 ### <img src="https://api.iconify.design/lucide/coffee.svg?color=%230ea5e9" width="18" height="18" alt=""> Timeless Brew
 
