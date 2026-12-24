@@ -84,11 +84,11 @@ A responsive developer portfolio presenting completed projects, technical skills
 
 ### <img src="https://api.iconify.design/lucide/coffee.svg?color=%230ea5e9" width="18" height="18" alt=""> Timeless Brew
 
-A front-end coffee shop web application designed for straightforward navigation and visual clarity.
+A full-stack coffee shop web application with a Firebase back end, designed for straightforward navigation and visual clarity.
 
-`HTML` `CSS` `JavaScript`
+`HTML` `CSS` `JavaScript` `Firebase`
 
-<sub>Completed • Front-end project</sub>
+<sub>Completed • Full-stack project</sub>
 
 ## GitHub Activity
 
