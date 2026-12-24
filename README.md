@@ -99,15 +99,6 @@ A front-end coffee shop web application designed for straightforward navigation 
 </picture>
 </div>
 
-<details>
-<summary><b><img src="https://api.iconify.design/lucide/chart-line.svg?color=%230ea5e9" width="18" height="18" alt=""> Contribution Graph</b> (click to open)</summary>
-<br>
-<picture>
-  <source media="(prefers-color-scheme: dark)" srcset="https://github-readme-activity-graph.vercel.app/graph?username=Markgian06&bg_color=0f172a&color=38bdf8&line=0369a1&point=ffffff&area=true&hide_border=true">
-  <img src="https://github-readme-activity-graph.vercel.app/graph?username=Markgian06&bg_color=f8fafc&color=0369a1&line=0369a1&point=0f172a&area=true&hide_border=true" alt="Contribution graph" width="100%">
-</picture>
-</details>
-
 ## Contact
 
 I am available for **internships**, **project collaboration** and **professional networking**.
