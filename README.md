@@ -93,6 +93,13 @@ A full-stack coffee shop web application with a Firebase back end, designed for 
 ## GitHub Activity
 
 <div align="center">
+  <a href="https://github.com/Markgian06">
+    <img src="https://ghchart.rshah.org/0369a1/Markgian06" alt="Mark Gian's GitHub contribution graph for the last year" width="100%">
+  </a>
+</div>
+<br>
+
+<div align="center">
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="https://streak-stats.demolab.com/?user=Markgian06&background=0f172a&stroke=38bdf8&ring=38bdf8&fire=38bdf8&currStreakLabel=38bdf8&sideLabels=e2e8f0&currStreakNum=e2e8f0&sideNums=e2e8f0&dates=94a3b8&hide_border=true">
   <img src="https://streak-stats.demolab.com/?user=Markgian06&background=f8fafc&stroke=0369a1&ring=0369a1&fire=0369a1&currStreakLabel=0369a1&sideLabels=1e293b&currStreakNum=1e293b&sideNums=1e293b&dates=475569&hide_border=true" alt="GitHub contribution streak" width="500">
