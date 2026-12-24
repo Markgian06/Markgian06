@@ -113,3 +113,9 @@ I am available for **internships**, **project collaboration** and **professional
 <sub><a href="#top">Back to top ↑</a></sub>
 
 </div>
+
+---
+
+<div align="center">
+<sub>© 2026 <b>Mark Gian Abejero</b> • BS Information Systems</sub>
+</div>
